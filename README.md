@@ -259,13 +259,11 @@ The threshold is tuned with F-beta (β = 1) using leave-one-year-out predictions
 | Hybrid Logistic Regression (`kb_only`) | 0.81 | 0.88 | 0.79 | 0.19 | 8 |
 | Hybrid Logistic Regression (`full`) | 0.78 | 0.89 | 0.74 | 0.27 | 9 |
 
-![Early-warning performance](models/figures/early_warning.png)
 
 ### Most predictive features
 
 The importance measures show what each model relied on, not what causes blooms.
 
-![Top features by model](models/figures/feature_importance.png)
 
 ### Key findings
 
